@@ -1,1 +1,1 @@
-Welcome to the i-diario wiki!
+Bem-vindo ao wiki do i-Diario!
